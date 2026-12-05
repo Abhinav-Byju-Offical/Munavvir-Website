@@ -247,7 +247,7 @@ export function Portfolio() {
         onPointerLeave={resetHeroParallax}
       >
         <div className="hero-art" aria-hidden="true">
-          <img src={glacierWatercolor.url} alt="" fetchPriority="high" />
+          <img src={glacierWatercolor} alt="" fetchPriority="high" />
           <span className="hero-wash" />
         </div>
         <div className="hero-inner page-shell">
@@ -258,7 +258,7 @@ export function Portfolio() {
               A story still unfolding
             </span>
             <img
-              src={munavvirPortrait.url}
+              src={munavvirPortrait}
               alt="Muhammed Munavvir wearing a light blue patterned shirt"
               fetchPriority="high"
               decoding="async"
