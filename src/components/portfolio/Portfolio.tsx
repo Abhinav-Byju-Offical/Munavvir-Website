@@ -26,7 +26,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import glacierWatercolor from "@/assets/glacier-watercolor.png.";
+import glacierWatercolor from "@/assets/glacier-watercolor.png";
 import munavvirPortrait from "@/assets/munavvir-portrait.png";
 import {
   aboutHighlights,
